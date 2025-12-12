@@ -22,7 +22,7 @@ The model was designed in Arrows.app and exported into Cypher for execution insi
 
 📁 Repository Structure
 
-This repository includes two main Cypher files:
+This repository includes a zip folder with two main Cypher files:
 
 1. create.cypher
 
@@ -33,6 +33,7 @@ Node creation
 Relationship creation
 
 Property assignments
+
 Use this file to build the initial database from scratch.
 
 2. test.cypher
@@ -72,9 +73,9 @@ Data exploration & retail analytics
 
 Open Neo4j Sandbox or run Neo4j locally
 
-Run create.cypher to generate the full graph
+Run create.cypher ( or open the file in notepad and manually copy paste to console ) to generate the full graph
 
-Run test.cypher to execute and verify the analytical queries
+Run test.cypher ( or open the file in notepad and manually copy paste to console ) to execute and verify the analytical queries
 
 Visualize the graph using:
 
